@@ -95,4 +95,4 @@ The mask comes back at 512x512 with 30,000 pixels: the 120,000 scene pixels shru
   they have different sizes. Spans of time ("flood event, dates 12 to 15") are markers.
 
 ---
-*Source: [`docs/tutorial-satellite-tiles.md`](https://github.com/OWNER/REPO/blob/main/docs/tutorial-satellite-tiles.md)*
+*Source: [`docs/tutorial-satellite-tiles.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/tutorial-satellite-tiles.md)*

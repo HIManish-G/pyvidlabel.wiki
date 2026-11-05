@@ -180,4 +180,4 @@ There is no label rename or delete command: labels are referenced by name from r
 Deleting an annotation: `ds.delete_annotations(video_id, ids)`. Asking to change or delete an id that does not exist is an error.
 
 ---
-*Source: [`docs/howto.md`](https://github.com/OWNER/REPO/blob/main/docs/howto.md)*
+*Source: [`docs/howto.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/howto.md)*

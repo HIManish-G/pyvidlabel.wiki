@@ -100,4 +100,4 @@ A `ReadPlan` arranges a list of reads by keyframe interval; `PlannedStream` spli
 | your own sampling policy | choose frames yourself and pass them to `plan_reads`; the library arranges the reading, not the choice |
 
 ---
-*Source: [`docs/architecture.md`](https://github.com/OWNER/REPO/blob/main/docs/architecture.md)*
+*Source: [`docs/architecture.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/architecture.md)*

@@ -65,4 +65,4 @@ Any Parquet reader (pandas, DuckDB, Polars, Spark) can read the annotation table
 `vidlabel.masks`.
 
 ---
-*Source: [`docs/compatibility.md`](https://github.com/OWNER/REPO/blob/main/docs/compatibility.md)*
+*Source: [`docs/compatibility.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/compatibility.md)*

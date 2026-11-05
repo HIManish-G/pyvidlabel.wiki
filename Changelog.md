@@ -13,6 +13,9 @@ Nothing has been published to PyPI yet, so versions below are internal milestone
 - Video and view ids cannot be `.` or `..`, and the manifest's video and view lists are checked the same way (`bad_manifest`).
 
 **Library**
+- Web interface, stage 1: `vidlabel ui PATH` (extra `vidlabel[ui]`). Local server with a token, a per-author draft with undo, redo and an
+  all-or-nothing commit, history with revert (last 50), background jobs with progress, and pages for overview, videos, viewer, track review,
+  validation, releases and history, plus (stage 2) adding and checking videos, folders for moved files, frame cache, labels, views and copying labels into a view. The viewer was then rebuilt around one current frame (frame cache and prefetch, playback clock, zoomable timeline with lanes and span editing, picture zoom and pan, a faster mask editor with redo; keys `,` `.` to jump between annotation edges and `C` to copy a box forward). The draft now refuses, at the time of the edit, a second box or mask for one track on a frame and track changes that would collide; the server gained `/api/annotations-range`, `/api/mask-png`, a windowed `/api/timeline`, and a frame cache that drops requests the page has replaced. Stage 3 adds drawing in the viewer: boxes, spans and masks (brush, eraser, polygon), moving and resizing boxes, and reshaping masks. See [Web interface](Web-Interface). `Dataset.derive_view_rows(dry_run=True)` reports what would be copied. `Dataset.update_annotations(..., mask=...)` replaces the mask of mask rows and recomputes their box.
 - Review by track: `Dataset.tracks()`, `update_track()`, `delete_track()`, a `track_id` filter on `annotations()`; commands
   `vidlabel tracks` and `vidlabel review --track`.
 - `Dataset.derive_view_rows()` and `vidlabel derive-view` copy whole-frame labels into a view.
@@ -47,4 +50,4 @@ Nothing has been published to PyPI yet, so versions below are internal milestone
 First documented version.
 
 ---
-*Source: [`docs/changelog.md`](https://github.com/OWNER/REPO/blob/main/docs/changelog.md)*
+*Source: [`docs/changelog.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/changelog.md)*

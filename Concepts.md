@@ -181,4 +181,4 @@ reads a frame range quickly by using the Parquet statistics to skip row groups t
 if validation finds errors.
 
 ---
-*Source: [`docs/concepts.md`](https://github.com/OWNER/REPO/blob/main/docs/concepts.md)*
+*Source: [`docs/concepts.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/concepts.md)*

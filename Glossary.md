@@ -38,4 +38,4 @@ Terms as vidlabel uses them. Each links to the page that defines it fully.
 | **writer** | Whoever modifies a video's annotation file. Rule today: one writer per video at a time. |
 
 ---
-*Source: [`docs/glossary.md`](https://github.com/OWNER/REPO/blob/main/docs/glossary.md)*
+*Source: [`docs/glossary.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/glossary.md)*

@@ -64,7 +64,7 @@ assert np.array_equal(masks.from_coco_rle(masks.to_coco_rle(m)), m)
 - To read masks for training, use `FrameSamples(..., kinds=("mask",), with_masks=True)`: you get `(N, H, W)` uint8
   arrays aligned with the boxes ([training](Training)).
 - To use another codec later, add a value to `MaskCodec` in the spec package and a module next to `masks.py` with a
-  lossless round-trip test ([CONTRIBUTING](https://github.com/OWNER/REPO/blob/main/CONTRIBUTING.md)).
+  lossless round-trip test ([CONTRIBUTING](https://github.com/HIManish-G/pyvidlabel/blob/main/CONTRIBUTING.md)).
 
 ---
-*Source: [`docs/masks.md`](https://github.com/OWNER/REPO/blob/main/docs/masks.md)*
+*Source: [`docs/masks.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/masks.md)*

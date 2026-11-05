@@ -181,4 +181,4 @@ release with no annotations works but prints a note, so an empty release is not 
 - [Writing a converter](Writing-a-Converter): bring in annotations you already have
 
 ---
-*Source: [`docs/getting-started.md`](https://github.com/OWNER/REPO/blob/main/docs/getting-started.md)*
+*Source: [`docs/getting-started.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/getting-started.md)*

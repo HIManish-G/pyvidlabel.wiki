@@ -137,6 +137,7 @@ derive_view_rows(
     labels: Sequence[str] | None = None,
     origins: Sequence[str] | None = None,
     statuses: Sequence[str] = ('unreviewed', 'approved'),
+    dry_run: bool = False,
 ) -> dict[str, Any]
 ```
 
@@ -147,7 +148,7 @@ copies only what is new. The originals stay. Rows that only partly overlap the r
 or mask would change it): they are counted in `skipped_partial`.
 
 Returns `copied`, `ids`, `already_derived`, and the skip counts `skipped_partial`, `skipped_outside`, `skipped_label`,
-`skipped_frames`. Whole-frame samples (no `view_id`) then see both the original and the copy: build whole-frame releases
+`skipped_frames`. With `dry_run=True` nothing is written and `copied` is how many rows would be. Whole-frame samples (no `view_id`) then see both the original and the copy: build whole-frame releases
 with `build(view_ids=[None])` to leave the copies out.
 
 #### `Dataset.frame_index`
@@ -218,6 +219,8 @@ update_annotations(
 
 Set columns (e.g. status='approved', label='x') on the given annotations. Returns rows changed. Ids that are not in
 this video raise KeyError (and nothing changes) unless `missing="ignore"`; giving no column to change is an error.
+`mask=` (a boolean array of the frame's size, or encoded bytes) replaces the mask of mask rows and sets their box from it;
+the result is checked like any write (box, size, kind), so a mask on a box row is refused.
 
 #### `Dataset.update_track`
 
@@ -1174,4 +1177,4 @@ Describes one compiled (training) build. release_id is derived from content, so 
 | `extra` | `dict[str, Any]` | empty | Build filters etc. |
 
 ---
-*Source: [`docs/python-api.md`](https://github.com/OWNER/REPO/blob/main/docs/python-api.md)*
+*Source: [`docs/python-api.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/python-api.md)*

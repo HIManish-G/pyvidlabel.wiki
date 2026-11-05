@@ -127,4 +127,4 @@ print("frame-level labels active at frame 10:", t["frame_labels"])
 - Load several trials into one dataset and split train and validation by video (`FrameSamples(videos=[...])`).
 
 ---
-*Source: [`docs/tutorial-animal-tracking.md`](https://github.com/OWNER/REPO/blob/main/docs/tutorial-animal-tracking.md)*
+*Source: [`docs/tutorial-animal-tracking.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/tutorial-animal-tracking.md)*

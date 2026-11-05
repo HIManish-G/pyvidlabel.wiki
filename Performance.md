@@ -76,4 +76,4 @@ Parquet against other table formats at large scale, several simultaneous writers
 and Windows and macOS timings. See [limitations](Limitations-and-Roadmap).
 
 ---
-*Source: [`docs/performance.md`](https://github.com/OWNER/REPO/blob/main/docs/performance.md)*
+*Source: [`docs/performance.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/performance.md)*

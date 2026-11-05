@@ -103,4 +103,4 @@ between runs, which is convenient while labelling and wrong for a result you wan
 4. When labels change, build again; the new id marks the new data, and the old release still reproduces the old run.
 
 ---
-*Source: [`docs/releases.md`](https://github.com/OWNER/REPO/blob/main/docs/releases.md)*
+*Source: [`docs/releases.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/releases.md)*

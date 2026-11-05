@@ -16,6 +16,7 @@
 - [Masks](Masks)
 - [Releases](Releases)
 - [Validation](Validation)
+- [Web interface](Web-Interface)
 - [Training](Training)
 - [Writing a converter](Writing-a-Converter)
 
@@ -31,6 +32,7 @@
 - [Compatibility and versioning](Compatibility-and-Versioning)
 - [Limitations and roadmap](Limitations-and-Roadmap)
 - [Security](Security)
+- [Web interface design](UI-Design)
 
 **Project**
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)

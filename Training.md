@@ -321,4 +321,4 @@ The loader is plain Python, NumPy and OpenCV and is written to work on all three
 under `if __name__ == "__main__":` on Windows and macOS: that is a PyTorch requirement, not a vidlabel one.
 
 ---
-*Source: [`docs/training.md`](https://github.com/OWNER/REPO/blob/main/docs/training.md)*
+*Source: [`docs/training.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/training.md)*

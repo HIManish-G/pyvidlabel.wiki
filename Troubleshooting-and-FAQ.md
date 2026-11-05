@@ -136,4 +136,4 @@ reads the live annotations and can change.
 **Is it on PyPI?** Not yet. Install from a source checkout ([getting started](Getting-Started#install)).
 
 ---
-*Source: [`docs/faq.md`](https://github.com/OWNER/REPO/blob/main/docs/faq.md)*
+*Source: [`docs/faq.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/faq.md)*

@@ -60,4 +60,4 @@ Datasets are plain folders and are not touched by installing or removing the pac
 [compatibility](Compatibility-and-Versioning#upgrading) for what changes between versions.
 
 ---
-*Source: [`docs/installation.md`](https://github.com/OWNER/REPO/blob/main/docs/installation.md)*
+*Source: [`docs/installation.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/installation.md)*

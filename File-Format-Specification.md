@@ -133,4 +133,4 @@ Each video has its own annotation file, so people working on different videos ne
 - **0.4.0.** First documented version.
 
 ---
-*Source: [`docs/SPEC.md`](https://github.com/OWNER/REPO/blob/main/docs/SPEC.md)*
+*Source: [`docs/SPEC.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/SPEC.md)*

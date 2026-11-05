@@ -17,7 +17,7 @@ the example below is a real script that the test suite runs.
 ## A complete example
 
 The made-up input is a CSV of tracked boxes (`frame,track,class,x,y,w,h,score`). It lives in
-[`examples/convert_csv.py`](https://github.com/OWNER/REPO/blob/main/examples/convert_csv.py):
+[`examples/convert_csv.py`](https://github.com/HIManish-G/pyvidlabel/blob/main/examples/convert_csv.py):
 
 ```python
 """Example converter: read a simple CSV of tracked boxes and add it to a vidlabel dataset.
@@ -208,4 +208,4 @@ call `ds.validate()` on the result. It never needs a spec change: custom data go
 | `the same track_id appears more than once in one frame` | duplicate objects share an id, or the file was converted twice |
 
 ---
-*Source: [`docs/converters.md`](https://github.com/OWNER/REPO/blob/main/docs/converters.md)*
+*Source: [`docs/converters.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/converters.md)*

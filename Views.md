@@ -117,4 +117,4 @@ both; build whole-frame releases with `build(view_ids=[None])` to leave the copi
 filter of `ds.annotations()`.
 
 ---
-*Source: [`docs/views.md`](https://github.com/OWNER/REPO/blob/main/docs/views.md)*
+*Source: [`docs/views.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/views.md)*

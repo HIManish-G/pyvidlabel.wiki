@@ -100,4 +100,4 @@ both track checks, so a reviewer who rejects a box can redraw it under the same 
 4. If you inherited a dataset that fails and you do not know why, validate with `VIDLABEL_DEBUG=1` to see the underlying traceback.
 
 ---
-*Source: [`docs/validation.md`](https://github.com/OWNER/REPO/blob/main/docs/validation.md)*
+*Source: [`docs/validation.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/validation.md)*

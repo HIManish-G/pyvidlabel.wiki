@@ -7,7 +7,7 @@ An honest list of what vidlabel does not do, what has not been verified, and wha
 | not included | why, and what to do |
 |---|---|
 | importers and exporters for COCO, YOLO, MOT, CVAT, ... | formats vary too much for one library to cover well. Write a converter on `add_annotations` ([guide](Writing-a-Converter)); a tested example is in `examples/convert_csv.py` |
-| a labelling interface | vidlabel is the format and library between labelling tools and training code. A local web interface for browsing and organising datasets is planned as a separate piece |
+| a labelling interface | vidlabel is the format and library between labelling tools and training code. A local web interface (`vidlabel ui`) can browse, review, validate and release; drawing boxes, spans and masks works on the whole frame (not inside a view) (see [Web interface](Web-Interface)) |
 | storing video pixels | datasets reference videos by path hint and content hash |
 | sampling policy (class balancing, weighting, curriculum) | it is the user's decision; vidlabel arranges cheap reading of the frames you choose (`ReadPlan`) |
 | keypoints, polygons, image-level classes as dedicated kinds | the three kinds are marker, box, mask. Keypoints and polygons can go in `extra` for now or be rasterised to masks; a new kind needs a spec change |
@@ -46,7 +46,7 @@ An honest list of what vidlabel does not do, what has not been verified, and wha
 ## Roadmap (not promises)
 
 1. Run and fix the Windows and macOS CI jobs.
-2. A local web interface to browse, review and organise datasets without the command line.
+2. Polish of the local web interface: an accessibility review, more shortcuts, drawing directly inside a view ([design](UI-Design)).
 3. Publish to PyPI under a final name; add a changelog automation and a signed release process.
 4. Decide on image collections (many images in one table) if people ask for them: single images already work as one-frame videos.
 5. More annotation kinds (keypoints, polygons) if a clear need appears; each needs a spec change and validator rules.
@@ -54,4 +54,4 @@ An honest list of what vidlabel does not do, what has not been verified, and wha
 Have a case that does not fit? The `extra` field and `x-` origins exist so that you do not have to wait for the format to change.
 
 ---
-*Source: [`docs/limitations.md`](https://github.com/OWNER/REPO/blob/main/docs/limitations.md)*
+*Source: [`docs/limitations.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/limitations.md)*

@@ -184,4 +184,4 @@ half-written file. A real multi-writer story (locks, or merging) is not designed
   a frame is now an error). Datasets written by earlier versions that contain such duplicates need fixing.
 
 ---
-*Source: [`docs/design-decisions.md`](https://github.com/OWNER/REPO/blob/main/docs/design-decisions.md)*
+*Source: [`docs/design-decisions.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/design-decisions.md)*

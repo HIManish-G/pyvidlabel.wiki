@@ -1,6 +1,6 @@
 # Development
 
-For people changing vidlabel itself. The short version is also in [CONTRIBUTING](https://github.com/OWNER/REPO/blob/main/CONTRIBUTING.md)
+For people changing vidlabel itself. The short version is also in [CONTRIBUTING](https://github.com/HIManish-G/pyvidlabel/blob/main/CONTRIBUTING.md)
 (replace the link with your repository's).
 
 ## Set up
@@ -52,7 +52,7 @@ and every page under its wiki name with links rewritten. Publishing is a copy an
 
 ```bash
 python docs/build_wiki.py wiki-out
-git clone https://github.com/OWNER/REPO.wiki.git
+git clone https://github.com/HIManish-G/pyvidlabel.wiki.git
 cp wiki-out/*.md REPO.wiki/ && cd REPO.wiki && git add -A && git commit -m "Update wiki" && git push
 ```
 
@@ -82,4 +82,4 @@ Not yet exercised (nothing is published). The intended steps:
 4. Tag, publish the spec package first and then the library (it pins the spec exactly), then publish the wiki.
 
 ---
-*Source: [`docs/development.md`](https://github.com/OWNER/REPO/blob/main/docs/development.md)*
+*Source: [`docs/development.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/development.md)*
