@@ -15,7 +15,7 @@ leaves to you. It is not a security audit; no one outside the project has review
 
 - Video and view ids are restricted to letters, digits, `.`, `_` and `-`, and cannot be `.` or `..`, so an id cannot make the library
   read or write outside its folder. `manifest.json` entries are checked the same way (a manifest naming a path is reported as
-  `bad_manifest`, not followed). Earlier development builds accepted `.` and `..`; this was found and fixed before any release.
+  `bad_manifest`, not followed).
 - The **recorded source path of a video is only a hint**. It is read when you ask for frames (`FrameReader`, `preview`, `check-video`).
   A dataset from someone else can name any path on your machine as a video source; the worst effect is that `ffprobe` or OpenCV is
   asked to open that file. Do not run preview or training on a dataset whose video paths you have not looked at (they are in
@@ -63,6 +63,14 @@ contact in the repository's security policy once one is added.
 
 What it does not do: encrypt traffic (it is plain HTTP, so do not expose it to the internet; use an SSH tunnel or a VPN), tell people apart
 (the name is not a login), or stop someone who has the token from editing. Treat the printed address like a password.
+
+## AI agents
+
+`vidlabel mcp` gives an agent no way to change the dataset. Its tools read, and propose rows into the agent's own draft: always `model`,
+`unreviewed`, author `agent:<name>`, size-capped, checked like any other edit, and all or nothing. The agent cannot approve, reject, delete,
+set `origin` or `author`, or commit; a person takes proposals in under *Proposals* and commits. The server runs over standard input and
+output, opens no port, and reads only the dataset it was started on and the video files that dataset names. Treat what an agent proposes as
+unreviewed model output, and its notes and labels as untrusted text.
 
 ---
 *Source: [`docs/security.md`](https://github.com/HIManish-G/pyvidlabel/blob/main/docs/security.md)*

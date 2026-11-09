@@ -17,6 +17,7 @@
 - [Releases](Releases)
 - [Validation](Validation)
 - [Web interface](Web-Interface)
+- [AI agents](AI-Agents)
 - [Training](Training)
 - [Writing a converter](Writing-a-Converter)
 
